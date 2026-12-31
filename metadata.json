@@ -1,0 +1,6 @@
+{
+  "name": "Nascimento Bank",
+  "description": "Banco digital completo com conta PF e PJ gratuita, cartão sem anuidade, Pix 24/7, simulador de crédito interativo, investimentos e segurança de ponta a ponta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
